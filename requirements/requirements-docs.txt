@@ -6,5 +6,5 @@ IPython==7.16.3
 ipykernel==5.3.4
 pandoc==1.0.2
 myst_nb==0.13.1
-docutils==0.16
+docutils==0.23.1
 matplotlib==3.5.0
